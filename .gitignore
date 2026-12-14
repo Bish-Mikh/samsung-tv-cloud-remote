@@ -1,0 +1,8 @@
+.env
+.dev.vars
+wrangler.toml
+credentials.bat
+*.apk
+__pycache__/
+*.pyc
+.wrangler/

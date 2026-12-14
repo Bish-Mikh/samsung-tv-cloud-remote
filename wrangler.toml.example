@@ -1,0 +1,11 @@
+name = "samsung-tv-cloud-remote"
+main = "worker.js"
+compatibility_date = "2026-06-21"
+
+[[kv_namespaces]]
+binding = "TV_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Cron Trigger: refresh OAuth token every 12 hours
+[triggers]
+crons = ["0 */12 * * *"]
